@@ -3,16 +3,799 @@
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <meta http-equiv="refresh" content="0; url=https://koshikdebanath.me" />
-    <title>Redirecting to Koshik Debanath's Portfolio</title>
-    <meta content="Redirecting to Koshik Debanath's new portfolio site" name="description" />
-    <meta content="portfolio, redirect, koshik debanath" name="keywords" />
+    <title>Koshik Debanath - Research Profile</title>
+    <meta content="Research Profile of Koshik Debanath - Data Scientist, Machine Learning Researcher, Computer Vision Expert" name="description" />
+    <meta content="research, machine learning, computer vision, data science, publications, academic profile" name="keywords" />
+    
+    <!-- Bootstrap CSS -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Chart.js for research visualizations -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   </head>
+
   <body>
-    <div style="text-align: center; padding: 50px; font-family: Arial, sans-serif;">
-      <h1>Redirecting...</h1>
-      <p>You are being redirected to my new portfolio site.</p>
-      <p>If you are not redirected automatically, <a href="https://koshikdebanath.me">click here</a>.</p>
+    <!-- Header -->
+    <header id="header" class="fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#home">Koshik Debanath</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#publications">Publications</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#research-analytics">Analytics</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold text-primary mb-4">Koshik Debanath</h1>
+                    <h2 class="h3 text-secondary mb-4">Software Engineer, Data Scientist & Machine Learning Researcher</h2>
+                    <p class="lead mb-4">A highly motivated researcher with extensive experience in Natural Language Processing, Generative AI, and Deep Learning, evidenced by multiple peer-reviewed publications. Seeking to pursue a PhD to develop novel multi-modal models and explore their applications in complex reasoning and misinformation detection.</p>
+                    <div class="d-flex gap-3 mb-4">
+                        <a href="#publications" class="btn btn-primary btn-lg">View Publications</a>
+                        <a href="#research" class="btn btn-outline-primary btn-lg">Research Areas</a>
+                        <a href="assets/img/Koshik_Debanath_CV.pdf" class="btn btn-outline-primary btn-lg" target="_blank" rel="noopener">CV</a>
+                    </div>
+                    <div class="d-flex gap-3">
+                        <a href="https://github.com/kowshik24" class="text-decoration-none" target="_blank">
+                            <i class="bi bi-github fs-4 text-dark"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/kowshik24" class="text-decoration-none" target="_blank">
+                            <i class="bi bi-linkedin fs-4 text-primary"></i>
+                        </a>
+                        <a href="mailto:koshik.debanath@gmail.com" class="text-decoration-none">
+                            <i class="bi bi-envelope fs-4 text-success"></i>
+                        </a>
+                        <a href="https://scholar.google.com/citations?user=U6CRjb8AAAAJ&hl=en" class="text-decoration-none" target="_blank">
+                            <i class="bi bi-google fs-4 text-warning"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="assets/img/koshik-debanath.png" alt="Koshik Debanath" class="img-fluid rounded-circle shadow" style="max-width: 300px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title mb-5">About Me</h2>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center">
+                                    <i class="bi bi-mortarboard-fill text-primary fs-1 mb-3"></i>
+                                    <h5 class="card-title">Education</h5>
+                                    <p class="card-text">B.Sc. in Computer Science and Engineering<br>
+                                    <strong>Rajshahi University of Engineering & Technology</strong><br>
+                                    CGPA: 3.27/4.00 (2018-2023)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center">
+                                    <i class="bi bi-gear-fill text-primary fs-1 mb-3"></i>
+                                    <h5 class="card-title">Expertise</h5>
+                                    <p class="card-text">Machine Learning, Computer Vision, NLP<br>
+                                    Deep Learning, Medical Imaging Analysis<br>
+                                    Low-Resource Language Processing</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Skills Section -->
+                    <div class="mt-5">
+                        <h3 class="mb-4">Technical Skills</h3>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="skill-category">
+                                    <h6 class="text-primary">Languages</h6>
+                                    <p>Python (Expert), C/C++, Java, JavaScript, SQL, MATLAB</p>
+                                </div>
+                                <div class="skill-category">
+                                    <h6 class="text-primary">AI/ML Frameworks</h6>
+                                    <p>PyTorch, TensorFlow, Keras, Scikit-learn, LangChain, Transformers, OpenCV</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="skill-category">
+                                    <h6 class="text-primary">AI/ML Expertise</h6>
+                                    <p>Generative AI (LLMs, RAG, Fine-tuning), NLP, Computer Vision, Deep Learning, Time Series Analysis, Prompt Engineering, Explainable AI (XAI), Data Mining</p>
+                                </div>
+                                <div class="skill-category">
+                                    <h6 class="text-primary">Tools & Platforms</h6>
+                                    <p>Git, Docker, FastAPI, Flask, Django, CI/CD, MLOps, Pinecone, MongoDB, MySQL, SQLite</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Research Publications</h2>
+            
+            <!-- Journal Articles -->
+            <div class="mb-5">
+                <h3 class="text-center mb-4">Journal Articles</h3>
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-3">
+                                    <span class="badge bg-warning">Under Review</span>
+                                    <small class="text-muted">July 2025</small>
+                                </div>
+                                <h5 class="card-title fw-bold">Bayesian Physics-Informed Neural Networks for Parameter Inference and Uncertainty Quantification in Reaction-Diffusion Models of Wound Healing</h5>
+                                <p class="card-text text-muted mb-3">This research presents a novel approach to wound healing modeling using Bayesian Physics-Informed Neural Networks, providing uncertainty quantification and parameter inference for complex biological systems.</p>
+                                <div class="d-flex gap-2 mb-3">
+                                    <span class="badge bg-light text-dark">Mathematical Biosciences</span>
+                                    <span class="badge bg-light text-dark">Physics-Informed Neural Networks</span>
+                                    <span class="badge bg-light text-dark">Wound Healing</span>
+                                    <span class="badge bg-light text-dark">Uncertainty Quantification</span>
+                                </div>
+                                <div class="publication-links">
+                                    <a href="https://ssrn.com/abstract=5366003" class="btn btn-sm btn-outline-primary me-2" target="_blank">SSRN Preprint</a>
+                                    <a href="http://dx.doi.org/10.2139/ssrn.5366003" class="btn btn-sm btn-outline-secondary" target="_blank">DOI</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conference Papers -->
+            <div class="mb-5">
+                <h3 class="text-center mb-4">Conference Papers</h3>
+                <div class="row g-4">
+                    <div class="col-lg-8 mx-auto">
+                        <!-- Publication 1 -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-3">
+                                    <span class="badge bg-primary">IEEE ICCIT 2023</span>
+                                    <small class="text-muted">2023</small>
+                                </div>
+                                <h5 class="card-title fw-bold">An Attention-Based Deep Learning Approach to Knee Injury Classification from MRI Images</h5>
+                                <!-- Add the Authors-->
+                                <p class="card-text text-muted mb-3">Authors: <strong>K. Debanath</strong>, A. F. M. M. Rahman, and M. A. Hossain</p>
+                                <!--
+                                I want to use like that:
+                                K. Debanath, A. F. M. M. Rahman and M. A. Hossain, "An Attention-Based Deep Learning Approach to Knee Injury Classification from MRI Images," 2023 26th International Conference on Computer and Information Technology (ICCIT), Cox's Bazar, Bangladesh, 2023, pp. 1-6, doi: 10.1109/ICCIT60459.2023.10441340. keywords: {Deep learning;Accuracy;Attention mechanisms;Magnetic resonance imaging;Computational modeling;Computer architecture;Feature extraction;Convolutional neural networks;Injuries;Testing;Knee Injuries;MRI Knee Images;Deep Learning Algorithms;Attention Mechanism;Convolutional Neural Networks(CNNs);Binary Classification;Multi-class classification;Data augmentation;Radiologists},
+
+
+                                -->
+                                <!-- <p class="card-text text-muted mb-3">K. Debanath, A. F. M. M. Rahman and M. A. Hossain, "An Attention-Based Deep Learning Approach to Knee Injury Classification from MRI Images," 2023 26th International Conference on Computer and Information Technology (ICCIT), Cox's Bazar, Bangladesh, 2023, pp. 1-6, doi: 10.1109/ICCIT60459.2023.10441340.</p> -->
+                                <!-- Abstract of the paper-->
+                                <p class="card-text text-muted mb-3"> Abstract—Knee injuries, prevalent in athletic and aging popu- lations, pose significant challenges to healthcare professionals due to their complex nature and the critical function of the knee joint. Early and accurate diagnosis is paramount to ensure effective treatment and minimize long-term complications. Traditional diagnostic methods, including physical examinations and imaging techniques like MRI, require expert interpretation and can sometimes be inconclusive. This study introduces an approach to knee injury classification using deep learning techniques by leveraging convolutional neural networks (CNNs) with Attention Mechanism. This research work integrates powerful feature extraction capabilities of CNN and feature refinement of attention mechanism for the binary and multi-class classification of knee MRI images, with the aim of accurately identifying specific knee injury types. Based on our experiment on two comprehensive knee MRI datasets, our custom CNN model achieved 88% testing accuracy on Dataset-1 (Binary classification) and 77% accuracy on Dataset-2 (Multi-class classification). Meanwhile, the Attention-based CNN model achieved 100% accuracy on Dataset- 1 (Binary Classification) and 91% accuracy on Dataset-2 (Multi- Class Classification). This approach not only holds promise for enhancing diagnostic accuracy but also for reducing the time to diagnosis.</p>
+                                
+                                <div class="d-flex gap-2 mb-3">
+                                    <span class="badge bg-light text-dark">Computer Vision</span>
+                                    <span class="badge bg-light text-dark">Medical Imaging</span>
+                                    <span class="badge bg-light text-dark">Deep Learning</span>
+                                    <span class="badge bg-light text-dark">Attention Mechanism</span>
+                                    <span class="badge bg-light text-dark">Convolutional Neural Networks(CNN)</span>
+                                    <!-- <span class="badge bg-light text-dark">Deep Learning Algorithms</span> -->
+                                </div>
+                                <div class="publication-links mb-3">
+                                    <a href="https://ieeexplore.ieee.org/document/10441340" class="btn btn-sm btn-outline-primary me-2" target="_blank">IEEE Xplore</a>
+                                    <a href="https://doi.org/10.1109/ICCIT60459.2023.10441340" class="btn btn-sm btn-outline-secondary" target="_blank">DOI</a>
+                                </div>
+                                <!-- Research Visualization -->
+                                <div class="research-visualization">
+                                    <h6 class="text-primary mb-3">Research Visualization</h6>
+                                    <div class="row">
+                                        <div class="col-12 text-center">
+                                            <!-- <canvas id="kneeInjuryChart" width="400" height="300"></canvas> -->
+                                            <!--Here I want to add image of my paper-->
+                                            <img src="assets/img/attention_mechanism_architechture.jpg" alt="Knee Injury Architechture" class="img-fluid rounded shadow">
+                                            <img src="assets/img/model_comparison_6_models.jpg" alt="Model Comparison" class="img-fluid rounded shadow">
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Publication 2 -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-3">
+                                    <span class="badge bg-success">ECCE 2025</span>
+                                    <small class="text-muted">2025</small>
+                                </div>
+                                <h5 class="card-title fw-bold">Advancing Low-Resource NLP: Contextual Question Answering for Bengali Language Using Llama</h5>
+                                <p class="card-text text-muted mb-3">Authors: <strong>K. Debanath</strong>, S. Aich, and A.Y Srizon</p>
+                                
+                                <!-- <p class="card-text text-muted mb-3">A comprehensive study on adapting large language models for Bengali language processing, addressing the challenges of low-resource language understanding and generation.</p> -->
+                                <p class="card-tex text-muted mb-3">Abstract—Natural language processing (NLP) has witnessed significant advancements in recent years, particularly in improving question-answering (QA) sys- tems for well-resourced languages such as English. However, the development of such systems for low- resource languages, including Bengali, remains insuf- ficiently explored. This study proposes an approach to developing a Bengali QA system utilizing the Llama- 3.2-3B-Instruct model, leveraging transfer learning techniques on a synthetic dataset derived from the SQuAD 2.0 benchmark. The experiments achieved an F1 score of 42.77%, marking a 4.02% improvement over the previous best performance of multilingual BERT (mBERT) variants. These results establish a benchmark against human responses and underscore the potential of transfer learning in advancing QA capa- bilities for Bengali and similar low-resource languages.</p>
+                                <div class="d-flex gap-2 mb-3">
+                                    <span class="badge bg-light text-dark">NLP</span>
+                                    <span class="badge bg-light text-dark">Bengali Language</span>
+                                    <span class="badge bg-light text-dark">Question Answering</span>
+                                    <span class="badge bg-light text-dark">Large Language Models</span>
+                                    <span class="badge bg-light text-dark">Llama Model</span>
+                                    <span class="badge bg-light text-dark">Fine-tuning</span>
+                                </div>
+                                <div class="publication-links mb-3">
+                                    <a href="https://ieeexplore.ieee.org/document/11013841" class="btn btn-sm btn-outline-primary me-2" target="_blank">IEEE Xplore</a>
+                                    <a href="https://doi.org/10.1109/ECCE64574.2025.11013841" class="btn btn-sm btn-outline-secondary" target="_blank">DOI</a>
+                                </div>
+                                <!-- Research Visualization -->
+                                <div class="research-visualization">
+                                    <h6 class="text-primary mb-3">Research Visualization</h6>
+                                    <div class="row">
+                                        <div class="col-12 text-center">
+                                            <!-- <canvas id="bengaliNLPChart" width="400" height="300"></canvas> -->
+                                            <img src="assets/img/bangla-llama.jpg" alt="Bangla-LLama Architechture" class="img-fluid rounded shadow">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Publication 3 -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-3">
+                                    <span class="badge bg-success">ECCE 2025</span>
+                                    <small class="text-muted">2025</small>
+                                </div>
+                                <h5 class="card-title fw-bold">Distinguishing Between Formal and Colloquial: A Multilingual BERT Approach to Bengali Language Classification</h5>
+                                <p class="card-text text-muted mb-3">Authors: S. Aich, <strong>K. Debanath</strong>, and A.Y Srizon</p>
+                                <p class="card-text text-muted mb-3">Abstract—The Bengali language, rich in history and cultural significance, poses unique challenges in Natu- ral Language Processing (NLP) due to its dual-register structure: Sadhu (formal) and Cholit (colloquial). These registers differ significantly in syntax, vocabu- lary, and usage, complicating tasks such as text classi- fication, translation, and sentiment analysis. Language models not specifically trained to recognize these dis- tinctions often misinterpret these variations, limiting the accuracy of Bengali NLP tools. To address this, a dataset from Mendeley was used to fine-tune the multilingual BERT (mBERT) model for distinguishing between Sadhu and Cholit registers. The fine-tuned model achieved an accuracy of 94.08%, effectively capturing the subtle lexical and syntactic differences between the two forms. This work advances Bengali NLP, enabling more precise applications in digital communication, automated translation, and linguistic analysis, while contributing to broader advancements in low-resource language processing.</p>
+                                <div class="d-flex gap-2 mb-3">
+                                    <span class="badge bg-light text-dark">Multilingual BERT</span>
+                                    <span class="badge bg-light text-dark">Text Classification</span>
+                                    <span class="badge bg-light text-dark">Bengali NLP</span>
+                                    <span class="badge bg-light text-dark">Fine-tuning</span>
+                                    <span class="badge bg-light text-dark">Sadhu and Cholit</span>
+                                    
+                                </div>
+                                <div class="publication-links mb-3">
+                                    <a href="https://ieeexplore.ieee.org/document/11013999" class="btn btn-sm btn-outline-primary me-2" target="_blank">IEEE Xplore</a>
+                                    <a href="https://doi.org/10.1109/ECCE64574.2025.11013999" class="btn btn-sm btn-outline-secondary" target="_blank">DOI</a>
+                                </div>
+                                <!-- Research Visualization -->
+                                <div class="research-visualization">
+                                    <h6 class="text-primary mb-3">Research Visualization</h6>
+                                    <div class="row">
+                                        <div class="col-12 text-center">
+                                            <!-- <canvas id="bengaliClassificationChart" width="400" height="300"></canvas> -->
+                                            <img src="assets/img/Bengali_word_cloud.png" alt="Bengali Word Cloud" class="img-fluid rounded shadow">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- Publication 4 -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-3">
+                                    <span class="badge bg-success">NCIM-2025</span>
+                                    <small class="text-muted">2025</small>
+                                </div>
+                                <h5 class="card-title fw-bold">Analyzing Bot Activity and Political Discourse in the 2024 U.S. Presidential Election: A Machine Learning Approach to Misinformation and Manipulation</h5>
+                                <p class="card-text text-muted mb-3">Authors: <strong>K. Debanath</strong>, S. Aich, and A.Y Srizon</p>
+                                <p class="card-text text-muted mb-3">Abstract—Social media has become a battleground for political discourse, with automated accounts (bots) playing a growing role in shaping public opinion and engagement. In the context of the 2024 U.S. Presidential Election, understanding bot activity is crucial for identifying potential misinformation and manipulation tactics. This study analyzes 50,191 tweets collected between May and July 2023 to assess bot prevalence and influence. Bot detection is conducted using Botometer API scores and a Random Forest Regressor (MSE: 0.0071, R2: 0.779), facilitating a multi- threshold analysis. Findings indicate a low overall bot presence (2.22% at a 0.7 threshold) but significant variations across political affiliations. While human-generated content dominates with a 15:1 engagement ratio, bots are most effective in cross- party discussions (engagement ratio: 0.145), whereas Democratic- focused bots exhibit the lowest engagement success. To deepen insights into election-related influence operations, a novel party- affiliation analysis framework is introduced, shedding light on platform-specific manipulation strategies and their implications for political discourse.</p>
+                                <div class="d-flex gap-2 mb-3">
+                                    <span class="badge bg-light text-dark">Social Media Analysis</span>
+                                    <span class="badge bg-light text-dark">2024 U.S. Presidential Election</span>
+                                    <span class="badge bg-light text-dark">Machine Learning</span>
+                                    <span class="badge bg-light text-dark">Political Discourse</span>
+                                </div>
+                                <div class="publication-links mb-3">
+                                    <!-- <a href="https://ieeexplore.ieee.org/document/11013999" class="btn btn-sm btn-outline-primary me-2" target="_blank">IEEE Xplore</a> -->
+                                    <!-- <a href="https://doi.org/10.1109/ECCE64574.2025.11013999" class="btn btn-sm btn-outline-secondary" target="_blank">DOI</a> -->
+                                </div>
+                                <!-- Research Visualization -->
+                                <div class="research-visualization">
+                                    <h6 class="text-primary mb-3">Research Visualization</h6>
+                                    <div class="row">
+                                        <div class="col-12 text-center">
+                                            <!-- <canvas id="bengaliClassificationChart" width="400" height="300"></canvas> -->
+                                            <img src="assets/img/party_engagement.png" alt="Distribution of mean engagements per post by political affiliation and account type. Boxplots show median values and interquartile ranges." class="img-fluid rounded shadow">
+                                            <img src="assets/img/actual_vs_predicted values with density.png" alt="Calibration plot comparing predicted probabilities (x- axis) with observed bot prevalence (y-axis). Heatmap intensity reflects data density." class="img-fluid rounded shadow">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Publication 5 -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-3">
+                                    <span class="badge bg-success">NCIM-2025</span>
+                                    <small class="text-muted">2025</small>
+                                </div>
+                                <h5 class="card-title fw-bold">Distinguishing Human-Written and AI-Generated Text: A Comprehensive Study Using Explainable Artificial Intelligence in Text Classification</h5>
+                                <p class="card-text text-muted mb-3">Authors: S. Aich, <strong>K. Debanath</strong>, and A.Y Srizon</p>
+                                <p class="card-text text-muted mb-3">Abstract—Enhancing interpretability without compromising accuracy is a critical challenge in text classification. This re- search explores the integration of Explainable Artificial In- telligence (XAI) techniques with advanced machine learning models, utilizing the Local Interpretable Model-Agnostic Expla- nations (LIME) framework to provide transparency. A fine-tuned BERT model achieved state-of-the-art performance, surpassing Random Forest and Sentence Embedding-based models with a perfect 100% accuracy (ROC-AUC score of 1.00). While Random Forest classifiers offered a solid baseline, they struggled with semantic nuances, underscoring the need for embedding- based approaches. The study highlights the inherent trade-off between interpretability and accuracy, demonstrating that while transformer-based models like BERT excel at capturing complex linguistic patterns, their ”black-box” nature necessitates tools like LIME for explainability. By bridging this gap, the research contributes to the development of more transparent, reliable, and high-performing AI systems.</p>
+                                <div class="d-flex gap-2 mb-3">
+                                    <span class="badge bg-light text-dark">Explainable AI</span>
+                                    <!-- <span class="badge bg-light text-dark">Human vs AI Classification</span> -->
+                                    <span class="badge bg-light text-dark">LIME</span>
+                                    <span class="badge bg-light text-dark">Random Forest Classifier</span>
+                                    <span class="badge bg-light text-dark">BERT</span>
+                                    <!-- <span class="badge bg-light text-dark">Machine Learning Interpretability</span> -->
+                                    <span class="badge bg-light text-dark">Semantic Text Embeddings</span>
+
+                                </div>
+                                <div class="publication-links mb-3">
+                                    <!-- <a href="https://ieeexplore.ieee.org/document/11013999" class="btn btn-sm btn-outline-primary me-2" target="_blank">IEEE Xplore</a> -->
+                                    <!-- <a href="https://doi.org/10.1109/ECCE64574.2025.11013999" class="btn btn-sm btn-outline-secondary" target="_blank">DOI</a> -->
+                                </div>
+                                <!-- Research Visualization -->
+                                <div class="research-visualization">
+                                    <h6 class="text-primary mb-3">Research Visualization</h6>
+                                    <div class="row">
+                                        <div class="col-12 text-center">
+                                            <!-- <canvas id="bengaliClassificationChart" width="400" height="300"></canvas> -->
+                                            <img src="assets/img/sample_18244_explanation-cropped.jpg" alt="LIME Output Illustrating the Explanation of a Human-Generated Text." class="img-fluid rounded shadow">
+                                            <img src="assets/img/sample_31856_explanation-cropped.jpg" alt="LIME Output Illustrating the Explanation of a AI-Generated Text." class="img-fluid rounded shadow">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Additional Publications -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-body">
+                                <h6 class="text-primary mb-3">Additional Accepted Papers</h6>
+                                <ul class="list-unstyled">
+                                    <!-- <li class="mb-2">• <strong>K. Debanath</strong>, S. Aich and A. Y. Srizon, "Analyzing Bot Activity and Political Discourse in the 2024 U.S. Presidential Election: A Machine Learning Approach to Misinformation and Manipulation," <strong>Accepted</strong>, <a href="https://www.confncim.org/" target="_blank">NCIM-2025</a></li> -->
+                                    <!-- <li class="mb-2">• S. Aich, <strong>K. Debanath</strong>, and A. Y. Srizon, "Distinguishing Human-Written and AI-Generated Text: A Comprehensive Study Using Explainable Artificial Intelligence in Text Classification," <strong>Accepted</strong>, <a href="https://www.confncim.org/" target="_blank">NCIM-2025</a></li> -->
+                                    <li class="mb-2">• <strong>K. Debanath</strong>, "Physics-Informed Neural Networks for Real-Time Anomaly Detection in Power System Dynamics," <strong>Accepted</strong>, <a href="https://confbim.com/" target="_blank">BIM 2025</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Areas Section -->
+    <section id="research" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Research Areas</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="bi bi-eye-fill text-primary fs-1 mb-3"></i>
+                            <h5 class="card-title">Computer Vision</h5>
+                            <p class="card-text">Medical image analysis, object detection, image classification, and attention mechanisms for visual understanding.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="bi bi-chat-quote-fill text-primary fs-1 mb-3"></i>
+                            <h5 class="card-title">Natural Language Processing</h5>
+                            <p class="card-text">Low-resource language processing, multilingual models, and language classification for Bengali and other languages.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="bi bi-brain text-primary fs-1 mb-3"></i>
+                            <h5 class="card-title">Machine Learning</h5>
+                            <p class="card-text">Deep learning, neural networks, and AI applications in healthcare, finance, and sports analytics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Analytics Section -->
+    <section id="research-analytics" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Research Analytics</h2>
+            <p class="text-center lead mb-5">Multi-dimensional analysis of research domains and impact</p>
+            
+            <!-- Research Domains Radar Chart -->
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <h4 class="card-title text-primary mb-4">Research Domains Analysis</h4>
+                            <p class="card-text mb-4">Comprehensive overview showing the distribution of research across different domains, including publications, citations, and impact scores.</p>
+                            <img src="assets/img/visualizations/research_domains_radar.png" alt="Research Domains Radar Chart" class="img-fluid rounded shadow">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Professional Experience</h2>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker bg-primary"></div>
+                            <div class="timeline-content">
+                                <h5 class="fw-bold">Software Engineer I</h5>
+                                <h6 class="text-primary">Universal Machine Inc. (Sunnyvale, CA, USA - Remote)</h6>
+                                <p class="text-muted mb-2">April 2025 - Present</p>
+                                <ul class="list-unstyled">
+                                    <li>• <strong>YouTube Live Stream Bot:</strong> Developed Chrome Extension automating YouTube Live chat using JavaScript, Chrome APIs, and async requests. Integrated YouTube & OpenAI APIs for real-time chat fetching/posting and AI response generation. Engineered AI features managing conversational history and prompt engineering for context/recall. Implemented secure Google OAuth and robust error handling for external APIs.</li>
+                                    <li>• <strong>cBORG DAO Governance Platform:</strong> Built full-stack decentralized governance platform using React/Next.js, FastAPI, PostgreSQL, and Ethereum smart contracts for community proposal voting and treasury management. Integrated OpenAI GPT-4o to automatically parse natural language chat messages into structured trading proposals with confidence scoring and real-time voting. Implemented SIWE wallet linking with nonce-based authentication, JWT tokens, and privacy-preserving user identity management.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-marker bg-success"></div>
+                            <div class="timeline-content">
+                                <h5 class="fw-bold">Data Scientist</h5>
+                                <h6 class="text-primary">Manaknightdigital Inc. (Toronto, ON, Canada - Remote)</h6>
+                                <p class="text-muted mb-2">March 2023 - April 2025</p>
+                                <ul class="list-unstyled">
+                                    <li>• <strong>Chatbot Development:</strong> Collected and processed product information using Excel, pandas, and openpyxl. Integrated GPT-4 to respond to user queries and manage token size limitations. Utilized libraries like nltk, sklearn, and Flask for deploying the chatbot.</li>
+                                    <li>• <strong>AI-driven Fraud Detection:</strong> Performed EDA and feature extraction on transaction datasets. Developed and optimized ML models including Xgboost, SVC, and Logistic Regression. Achieved 90% accuracy in detecting fraudulent transactions and deployed the system using Flask.</li>
+                                    <li>• <strong>Data-driven ChatBot for Financial Queries:</strong> Implemented RAG and Pinecone, enhancing data retrieval speed by 40%, enabling faster decision-making for lenders. Improved data retrieval accuracy by 25% using Cohere reranking, resulting in more precise financial advice. Applied Beautiful Soup and PyPDF2 for data scraping and processing.</li>
+                                    <li>• <strong>Sports Data Analysis ChatBot:</strong> Scraped and analyzed football data to predict match outcomes. Integrated RAG and Pinecone for efficient data querying and vector database management. Employed Beautiful Soup and PyPDF2 for data collection, analyzing 2 million football data points to achieve a 90% prediction accuracy, supporting strategic betting decisions.</li>
+                                    <li>• <strong>Custom Image Generation System:</strong> Developed an image generation platform using Stable Diffusion. Fine-tuned custom models to generate images based on user-defined presets. Utilized PyTorch and transformers for model training and deployment and finally used Docker for containerization.</li>
+                                    <li>• <strong>AI-driven Data Matching System:</strong> Organizational data was segmented using models such as Llama-2-7B and then fine-tuned to extract sections and subsections. Applied cosine similarity for matching data to specific tenders. Integrated GPT-4 for generating rationale from corresponding data. Matched organizational data against specific tenders, increasing successful tender submissions by 70%.</li>
+                                    <li>• <strong>AI-Powered Collectible Authentication & Appraisal Platform:</strong> Trained deep learning models (PyTorch/TensorFlow, e.g., InceptionV3, ResNet50, CLIP) for image classification (authenticity) and similarity search. Engineered an efficient CLIP+FAISS image similarity system for large-scale appraisal lookups. Developed Flask/FastAPI APIs to serve model predictions (classification, similarity, appraisal). Designed a multi-modal tag identification system using Serverless (RunPod API), TF-IDF, and CLIP/FAISS similarity. Implemented asynchronous data pipelines for large-scale image and metadata ingestion from APIs. Developed a Streamlit web application for user image uploads and displaying similarity/appraisal results via API calls.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Research Projects</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">AI Investment Committee for Binance</h5>
+                            <p class="card-text">Multi-agent AI system with specialized agents for cryptocurrency investment recommendations.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/kowshik24/binance-agent" class="btn btn-sm btn-outline-primary me-2" target="_blank">GitHub</a>
+                                <a href="https://binance-agent.streamlit.app/" class="btn btn-sm btn-outline-secondary" target="_blank">Live App</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Stock Price Forecasting</h5>
+                            <p class="card-text">LSTM models for stock price prediction in Bangladeshi and global markets.</p>
+                            <div class="project-links">
+                                <a href="https://bdstock.streamlit.app/" class="btn btn-sm btn-outline-primary me-2" target="_blank">BD App</a>
+                                <a href="https://stocksage.streamlit.app/" class="btn btn-sm btn-outline-secondary" target="_blank">Global App</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">AI vs Human Text Detector</h5>
+                            <p class="card-text">Interactive web application to classify human-written vs AI-generated text.</p>
+                            <div class="project-links">
+                                <a href="https://decoding-ai-vs-human.onrender.com/" class="btn btn-sm btn-outline-primary" target="_blank">Live App</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">DataSciencePilot (RAG System)</h5>
+                            <p class="card-text">Chat-based interface for querying custom PDFs using Pinecone and LLaMA-2.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/kowshik24/DataSciencePilot" class="btn btn-sm btn-outline-primary" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">CVAnalyzerPro</h5>
+                            <p class="card-text">AI tool for automatically scoring candidate CVs against job requirements.</p>
+                            <div class="project-links">
+                                <a href="https://cvanalyzerpro-lxv2nxsyvdx5ap55fbh9jl.streamlit.app/" class="btn btn-sm btn-outline-primary" target="_blank">Live App</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">UberRidePrediction</h5>
+                            <p class="card-text">XGBoost model packaged as Python module for Uber fare prediction.</p>
+                            <div class="project-links">
+                                <a href="https://pypi.org/project/UberRidePrediction/" class="btn btn-sm btn-outline-primary me-2" target="_blank">PyPI</a>
+                                <a href="https://uber-ride-price-prediction.onrender.com/" class="btn btn-sm btn-outline-secondary" target="_blank">Live App</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Pinecone Integration Suite</h5>
+                            <p class="card-text">Authored and published two Python libraries to simplify data handling for RAG systems.</p>
+                            <div class="project-links">
+                                <a href="https://pypi.org/project/pineconeutils/" class="btn btn-sm btn-outline-primary" target="_blank">PyPI</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">CaptionCraft</h5>
+                            <p class="card-text">Web application to generate image captions using the Google Gemini Pro Vision API.</p>
+                            <div class="project-links">
+                                <a href="https://captioncraft-b7h9xotupkyi2xs64gxmo9.streamlit.app/" class="btn btn-sm btn-outline-primary" target="_blank">Live App</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Market Price Prediction</h5>
+                            <p class="card-text">Implemented and compared multiple time-series models to predict product prices.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/kowshik24/Time-Series-Analysis" class="btn btn-sm btn-outline-primary" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Movie Recommendation</h5>
+                            <p class="card-text">Implemented a KNN model using cosine similarity to recommend movies based on user input.</p>
+                            <div class="project-links">
+                                <a href="https://movie-recommendation-ae4m.onrender.com/" class="btn btn-sm btn-outline-primary" target="_blank">Live App</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Potato Disease Classification</h5>
+                            <p class="card-text">Built a CNN model achieving near-100% accuracy in classifying potato diseases from images.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/kowshik24/Potato-Disease-Classification" class="btn btn-sm btn-outline-primary" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Diabetes Prediction</h5>
+                            <p class="card-text">Constructed an Artificial Neural Network with PyTorch to predict patient diabetes status.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/kowshik24/Diabetes-Prediction-Pytorch-ANN" class="btn btn-sm btn-outline-primary" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Competitions & Achievements Section -->
+    <section id="achievements" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Competitions & Achievements</h2>
+            <div class="row g-4">
+                <div class="col-lg-8 mx-auto">
+                    <div class="achievement-grid">
+                        <div class="achievement-item">
+                            <i class="bi bi-trophy-fill text-warning"></i>
+                            <span><strong>Hackathon Champion at Machine Hack:</strong> Global Ranking 539 out of 8,861</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="bi bi-award-fill text-success"></i>
+                            <span><strong>Data Science Student Championship:</strong> Secured 7th position among 1,029 participants</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="bi bi-star-fill text-primary"></i>
+                            <span><strong>LLM Hackathon:</strong> Ranked 5th out of 227 participants</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="bi bi-medal-fill text-info"></i>
+                            <span><strong>Rental Bikes Volume Prediction:</strong> Ranked 3rd</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="bi bi-gem-fill text-danger"></i>
+                            <span><strong>House Prices Prediction:</strong> Ranked 24th out of 2,885 with 87% accuracy</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="bi bi-trophy-fill text-warning"></i>
+                            <span><strong>Subscriber Prediction Talent Search:</strong> Ranked 26th out of 5,045 participants</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="bi bi-award-fill text-success"></i>
+                            <span><strong>Analytics Olympiad 2022:</strong> Ranked 82nd out of 1,029 participants</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="bi bi-star-fill text-primary"></i>
+                            <span><strong>Data Science Student Championship - South Zone:</strong> Ranked 73rd out of 554 participants</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Open Source Contributions Section -->
+    <section id="opensource" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Open Source Contributions</h2>
+            <div class="row g-4">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">OpenLLMetry</h5>
+                            <p class="card-text">Open-source observability framework for LLM applications</p>
+                            <ul class="list-unstyled">
+                                <li>• Resolved bug in Python data classes serialization (<a href="https://github.com/traceloop/openllmetry/pull/2800" target="_blank">PR #2800</a>)</li>
+                                <li>• Fixed TypeError in OpenAI embeddings metrics handler (<a href="https://github.com/traceloop/openllmetry/pull/1836" target="_blank">PR #1836</a>)</li>
+                                <li>• Added automated tests and improved stability</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card border-0 shadow-sm mt-3">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">Pinecone Canopy</h5>
+                            <p class="card-text">RAG framework and context engine for retrieval-augmented generation systems</p>
+                            <a href="https://github.com/pinecone-io/canopy/commit/44cfad11add34fc61d6e9f9f0ac4071ff24195bf" target="_blank" class="btn btn-sm btn-outline-primary">View Commit</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Certifications & Professional Development</h2>
+            <div class="row g-4">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">Understanding and Applying Text Embeddings</h5>
+                            <p class="card-text"><strong>DeepLearning.AI</strong> - November 2024</p>
+                            <p class="card-text">A comprehensive short course on the end-to-end development of applications using text embeddings.</p>
+                            <div class="certification-details">
+                                <h6 class="text-secondary">Key Topics:</h6>
+                                <ul class="list-unstyled">
+                                    <li>• Fundamentals of creating, understanding, and visualizing embedding spaces</li>
+                                    <li>• Leveraging embeddings for practical applications like semantic search and retrieval</li>
+                                    <li>• Building a complete Q&A system (Retrieval-Augmented Generation) using Google's Vertex AI</li>
+                                </ul>
+                            </div>
+                            <a href="https://learn.deeplearning.ai/accomplishments/d7737c7e-dd47-41fb-b1d6-5ae635201560" class="btn btn-sm btn-outline-primary" target="_blank">View Certificate</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title mb-5">Get In Touch</h2>
+                    <p class="lead mb-4">Interested in research collaboration, academic inquiries, or professional opportunities?</p>
+                    <div class="contact-info mb-4">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="contact-item">
+                                    <i class="bi bi-envelope text-primary"></i>
+                                    <span>koshik.debanath@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="contact-item">
+                                    <i class="bi bi-phone text-primary"></i>
+                                    <span>+8801855675763</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-center gap-4 mb-4">
+                        <a href="mailto:koshik.debanath@gmail.com" class="btn btn-primary">
+                            <i class="bi bi-envelope me-2"></i>Email Me
+                        </a>
+                        <a href="https://linkedin.com/in/kowshik24" class="btn btn-outline-primary" target="_blank">
+                            <i class="bi bi-linkedin me-2"></i>LinkedIn
+                        </a>
+                    </div>
+                    <p class="text-muted">Based in Rajshahi, Bangladesh | Available for remote collaboration</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 bg-dark text-white text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Koshik Debanath. All rights reserved.</p>
     </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
   </body>
 </html>
